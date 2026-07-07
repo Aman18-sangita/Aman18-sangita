@@ -65,7 +65,6 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aman18-sangita&theme=tokyonight&hide_border=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aman18-sangita&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
 </p>
 
 ---
