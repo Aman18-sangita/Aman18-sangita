@@ -13,7 +13,7 @@
 ---
 
 ## 🌍 About Me
-- 🎓 **CSE Undergrad @ VIT**, specializing in Information Security (2022–2026, CGPA 8.41/10).
+- 🎓 **CSE Undergrad @ VIT**, specializing in Information Security (2022–2026, CGPA 8.43/10).
 - 🛡️ Built a **machine learning-based Intrusion Detection System (IDS)** using XGBoost on the KDDCup99 & NSL-KDD datasets, deployed via AWS S3 and SageMaker.
 - 📄 Co-authored a research paper: *"Intrusion Detection System Using XGBoost for Cloud Environments"* (2025).
 - 💻 Passionate about:
